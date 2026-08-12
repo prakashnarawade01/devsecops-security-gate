@@ -13,9 +13,17 @@ for file in os.listdir("."):
             for word in security_words:
                 if word in line:
                     security_issue = True
-                    print("🚨 Security issue found:", word, "in", file, "Line:", line_number)
+                    print(
+                        "Security issue found:",
+                        word,
+                        "in",
+                        file,
+                        "Line:",
+                        line_number
+                    )
 
 if security_issue:
     sys.exit(1)
 else:
+
     sys.exit(0)
